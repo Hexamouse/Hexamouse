@@ -1,4 +1,4 @@
-# Hi, I'm Dzikri Maulana (`hexamouse`)
+# Hi, I'm Dzikri Maulana
 
 Fullstack Developer focused on **Web, Backend, and Systems**.  
 I build things from concept to deployment—prioritizing readability, security, and clean architecture.
